@@ -6,13 +6,17 @@ Xtream Codes ve M3U listeleri için IPTV oynatıcı. Mac ve Samsung Smart TV / S
 
 ## İndir
 
-Son sürüm: **[Releases](../../releases/latest)**
+<p align="center">
+  <a href="https://github.com/turgutkumas3-create/tk-tv/releases/latest/download/TK-TV-mac-arm64.dmg"><img alt="Mac (M1–M4) indir" src="https://img.shields.io/badge/Mac_M1%E2%80%93M4-%C4%B0ND%C4%B0R-ff5a3c?style=for-the-badge&logo=apple&logoColor=white" height="46"></a>
+  &nbsp;
+  <a href="https://github.com/turgutkumas3-create/tk-tv/releases/latest/download/TK-TV-mac-x64.dmg"><img alt="Mac (Intel) indir" src="https://img.shields.io/badge/Mac_Intel-%C4%B0ND%C4%B0R-ff5a3c?style=for-the-badge&logo=apple&logoColor=white" height="46"></a>
+  &nbsp;
+  <a href="https://github.com/turgutkumas3-create/tk-tv/releases/latest/download/TK-TV.wgt"><img alt="Samsung TV indir" src="https://img.shields.io/badge/Samsung_TV-%C4%B0ND%C4%B0R-1428a0?style=for-the-badge&logo=samsung&logoColor=white" height="46"></a>
+</p>
 
-| Cihaz | Dosya |
-|---|---|
-| Mac (Apple Silicon: M1, M2, M3, M4) | `TK-TV-mac-arm64.dmg` |
-| Mac (Intel) | `TK-TV-mac-x64.dmg` |
-| Samsung TV / Smart Monitor (Tizen) | `TK-TV.wgt` |
+<p align="center"><sub>Hangi Mac'in olduğunu bilmiyorsan: sol üstteki Apple menüsü → <b>Bu Mac Hakkında</b>. "Çip: Apple M…" yazıyorsa <b>M1–M4</b>, "İşlemci: Intel" yazıyorsa <b>Intel</b> butonuna bas.</sub></p>
+
+Tüm dosyalar ve sürüm notları: **[Releases](../../releases/latest)**
 
 ## Mac'e kurulum
 
