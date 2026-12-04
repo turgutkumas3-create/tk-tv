@@ -1,4 +1,4 @@
-# TK TV
+# TK IPTV
 
 Xtream Codes ve M3U listeleri için IPTV oynatıcı. Mac, iPhone ve Samsung Smart TV / Smart Monitor (Tizen) için.
 
@@ -20,21 +20,24 @@ Xtream Codes ve M3U listeleri için IPTV oynatıcı. Mac, iPhone ve Samsung Smar
 
 Tüm dosyalar ve sürüm notları: **[Releases](../../releases/latest)**
 
-## iPhone'a kurulum (SideStore)
+## iPhone'a kurulum
 
-App Store'da olmadığı için `.ipa` dosyası **SideStore** (ya da AltStore) ile kurulur. Ücretsiz Apple hesabıyla çalışır.
+App Store'da olmadığı için `TK-TV.ipa` dosyası kendi Apple ID'nle (ücretsiz hesap yeterli) imzalanarak kurulur. En kolay yol Mac'teki **iloader** uygulaması:
 
-1. iPhone'a **SideStore**'u kur: [sidestore.io](https://sidestore.io) adresindeki kurulum adımlarını bir kez yap (bilgisayar sadece bu ilk adımda gerekir).
-2. iPhone'da yukarıdaki **iPhone İNDİR** butonuna bas; `TK-TV.ipa` dosyası İndirilenler'e iner.
-3. SideStore → **My Apps** → sol üstteki **+** → `TK-TV.ipa` dosyasını seç. Apple ID'ni SideStore ister; bir kez girmen yeterli, SideStore hatırlar.
-4. Gerekirse **Ayarlar → Genel → VPN ve Aygıt Yönetimi** bölümünde kendi Apple ID'ne **Güven** de.
+1. Mac'e [iloader](https://github.com/nab138/iloader/releases/latest/download/iloader-darwin-universal.dmg)'ı indir ve aç, Apple ID'nle giriş yap.
+2. Yukarıdaki **iPhone İNDİR** butonuyla `TK-TV.ipa`'yı Mac'e indir.
+3. iPhone'u kabloyla Mac'e bağla. iloader'da iPhone'unu (**USB**) seç → **Import IPA** → `TK-TV.ipa`.
+4. iPhone'da **Ayarlar › Genel › VPN ve Aygıt Yönetimi**'nde Apple ID'ne **Güven** de; **Ayarlar › Gizlilik ve Güvenlik › Geliştirici Modu**'nu aç.
 
-**7 günlük yenileme otomatik olsun:** Ücretsiz Apple hesabıyla kurulan uygulamalar 7 gün geçerlidir. SideStore bunu kendisi yeniler:
-- **Ayarlar → Genel → Arka Planda Uygulama Yenileme** açık olsun, SideStore için de açık olsun.
-- SideStore'u haftada bir açman yeterli; süresi yaklaşan uygulamaları kendiliğinden yeniler.
-- Apple ID'n SideStore'da kayıtlı kaldığı için her seferinde girmen gerekmez.
+Ücretsiz Apple hesabıyla kurulan uygulamalar **7 gün** geçerlidir; süre dolunca aynı adımlarla (3. adım) yeniden kurman yeterli, listen silinmez. İstersen SideStore/AltStore ile de kurabilirsin.
 
-**TK TV girişi:** Liste bilgilerini ilk girdiğinde iPhone "Parolayı kaydet?" diye sorar; **Kaydet** dersen sonraki girişlerde kullanıcı adı ve şifre otomatik dolar.
+## Telefondan TV'ye liste aktarma (karekod)
+
+1. TV'de **TK IPTV**'yi aç → **Ayarlar › Telefondan aktar** (liste yoksa açılış ekranında). Ekranda bir karekod çıkar.
+2. iPhone'da **Kamera**'yla karekodu okut, **TK TV'de aç**'a dokun → **Gönder**.
+3. TV listeyi birkaç saniyede alır. Kamera açmazsa telefondaki TK TV'de **Ayarlar › TV'ye gönder**'e TV'deki kodu yaz.
+
+Liste, gönderilmeden önce telefonda şifrelenir ve ntfy.sh aktarma servisi üzerinden TV'ye ulaşır; kod 10 dakika geçerlidir.
 
 ## Mac'e kurulum
 
